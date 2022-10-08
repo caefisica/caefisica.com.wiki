@@ -1,0 +1,1 @@
+Sección para recopilar guías de uso y manuales de buen uso sobre la sintaxis al momento de redactar en la página web del CAE-Física.
