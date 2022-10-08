@@ -10,3 +10,4 @@ Ya hemos establecido las abreviaturas para los exámenes. Los puedes ver [este a
 2. El Plan de Estudios tendrá la siguiente sintaxis: ````PE_[año]_[grado]_[especialización].pdf```
 
 Ejemplo: ```PE_2020_Maestría_Geofísica.pdf```
+3. El horario tendrá la siguiente sintaxis: ```H_[año]_Facultad.pdf```
